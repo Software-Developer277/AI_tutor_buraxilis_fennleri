@@ -10,7 +10,7 @@ Qeydiyyat/giriş var; istifadəçi hər zaman qaldığı yerdən davam edə bili
 - **Yoxlama quizləri** — hər dərsin sonunda (keçid həddi 66%)
 - **Yekun imtahan** — fənnin bütün dərsləri keçildikdən sonra açılır (keçid həddi 60%)
 - **Qaldığın yerdən davam et** — son baxılan və ya növbəti açıq dərs dashboard-da göstərilir
-- **AI müəllim izahı** — səhv cavablar üçün Claude səbəb və qayda izah edir (açar yoxdursa sadə izah göstərilir)
+- **AI müəllim izahı** — səhv cavablar üçün Gemini səbəb və qayda izah edir (açar yoxdursa sadə izah göstərilir)
 
 ## Qurulum
 
@@ -21,18 +21,7 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## İşə salma
 
-```bash
-# (istəyə bağlı) AI izahları üçün
-export ANTHROPIC_API_KEY="sk-ant-..."
-# export ANTHROPIC_MODEL="claude-haiku-5-5"
-
-# Production üçün mütləq dəyişdirin
-export EDU_SECRET="uzun-və-təsadüfi-bir-sətir"
-
-python app.py
-```
 
 Brauzerdə `http://127.0.0.1:5000` açın.
 
